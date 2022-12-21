@@ -1,5 +1,5 @@
 ## [Introduction](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/Introduction)
 ## [The Config](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/The-Config)
-## Installation Process
-## Troubleshooting
-## F.A.Q
+## [Config Setup](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/Config-Setup)
+## [Troubleshooting](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/Troubleshooting)
+## [F.A.Q](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/FAQ)
