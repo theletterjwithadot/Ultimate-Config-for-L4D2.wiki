@@ -2,4 +2,4 @@
 ## [The Config](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/The-Config)
 ## [Config Setup](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/Config-Setup)
 ## [Troubleshooting](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/Troubleshooting)
-## [F.A.Q](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/FAQ)
+## [Frequently Asked Questions](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/Frequently-Asked-Questions)
