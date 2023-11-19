@@ -1,5 +1,3 @@
-🚧 Work in progress 🚧
-
-* Many players don't have the basic settings for Left 4 Dead 2, which makes it hard for them to play well on the competitive servers. This is especially true if they are playing on servers that have a tick rate of 100 or more.
-* This config is intended to provide a player with the necessary adjustments and also incorporates supplementary features that aid and enhance their gameplay.
-* The purpose of sharing this config is to get more players to have the optimal settings configured for this game so that everyone can have a better gaming experience all together.
+* Numerous players lack essential settings for Left 4 Dead 2, particularly when engaging in competitive play on servers with a tick rate of 100 or higher. This can significantly impact their performance.
+* The goal of this configuration is to equip players with the essential adjustments and additional features that can bolster and refine their gameplay.
+* By sharing this configuration, the aim is to encourage more players to adopt optimal settings for the game. This collective effort contributes to an improved gaming experience for everyone involved.
