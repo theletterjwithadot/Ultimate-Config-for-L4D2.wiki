@@ -1,5 +1,3 @@
-🚧 Work in progress 🚧
+This Wiki is here to provide all the info you need to understand and use this config. 
 
-The objective of this Wiki is to provide as much information as possible for someone looking to understand this config, and also to answer some frequently asked questions that I get.
-
-I hope to be as detailed as possible in order to help those who are having a hard time understanding the config or even applying the config.
+I've included answers to common questions to make things as clear as possible for anyone struggling with the setup.
