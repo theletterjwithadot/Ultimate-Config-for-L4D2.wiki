@@ -1,8 +1,0 @@
-## [Home](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki)
-* ### [Disclaimer](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/Disclaimer)
-* ### [Introduction](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/Introduction)
-* ### [Backing Up Current Config](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/Backing-Up-Current-Config)
-* ### [The Config](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/The-Config)
-* ### [Config Setup](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/Config-Setup)
-* ### [Troubleshooting](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/Troubleshooting)
-* ### [Frequently Asked Questions](https://github.com/theletterjwithadot/Ultimate-Config-for-L4D2/wiki/Frequently-Asked-Questions)
